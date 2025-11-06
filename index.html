@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Nilai Mahasiswa</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-4 bg-light">
+  <div class="container shadow p-4 bg-white rounded">
+    <h2 class="text-center text-primary mb-4">Form Input Nilai Mahasiswa</h2>
+
+    <form id="nilaiForm">
+      <div class="mb-3">
+        <label class="form-label">Nama</label>
+        <input type="text" id="nama" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">NIM</label>
+        <input type="text" id="nim" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Mata Kuliah</label>
+        <input type="text" id="matkul" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Nilai</label>
+        <input type="number" id="nilai" class="form-control" required>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Simpan Nilai</button>
+    </form>
+
+    <div class="text-center mt-4">
+      <a href="data.html" class="btn btn-outline-secondary">Lihat Data Nilai</a>
+    </div>
+  </div>
+
+  <script type="module" src="logic.js"></script>
+</body>
+</html>
